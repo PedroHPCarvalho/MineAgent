@@ -1,0 +1,10 @@
+# Dependências Python para interface de voz
+# Instalar com: pip install -r requirements.txt
+
+sounddevice>=0.4.6
+numpy>=1.24.0
+keyboard>=0.13.5
+gtts>=2.3.0
+pygame>=2.5.0
+requests>=2.31.0
+python-dotenv>=1.0.0

@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+
+# Ambiente
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos temporários de voz
+voice_input.txt
+voice_output.txt
+
+# Logs
+*.log
+
+# Build
+dist/
+
+# Sistema
+.DS_Store
+Thumbs.db

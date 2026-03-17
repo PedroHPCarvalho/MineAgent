@@ -1,0 +1,25 @@
+{
+  "name": "mineflayer-bot-basic",
+  "version": "1.0.0",
+  "description": "Bot básico do Minecraft usando mineflayer e mineflayer-pathfinder para testes de conexão e navegação",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "keywords": [
+    "mineflayer",
+    "minecraft",
+    "bot",
+    "pathfinder"
+  ],
+  "author": "Desenvolvedor Node.js",
+  "license": "MIT",
+  "dependencies": {
+    "mineflayer": "^4.17.0",
+    "mineflayer-pathfinder": "^2.4.3",
+    "vec3": "^0.1.4",
+    "dotenv": "^16.4.7"
+  }
+}
